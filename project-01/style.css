@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap");
+
+:root {--purple: #67288e;
+  --orange: #a74217;
+  --cream: #fff7ed;
+  --white: #ffffff;
+  --ink: #291a32;
+  --muted: #625168;
+  --border: #816e89;
+  --peach: #ffdfb1;}
+
+body {margin: 0;
+  font-family: "DM Sans", Arial, sans-serif;
+  line-height: 1.6;
+  background-color: var(--cream);
+  color: var(--ink);}
+
+.container {max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;}
+
+.site-header {background-color: var(--peach);
+  padding: 20px 0;}
+
+.header-content {display: flex;
+  justify-content: space-between;
+  align-items: center;}
+
+h1 {margin: 0;
+  font-size: 32px;}
+
+nav {display: flex;
+  flex-wrap: wrap;
+  gap: 8px;}
+
+nav a {color: var(--ink);
+  padding: 6px 10px;
+  transition: background-color 0.2s;}
+
+nav a:hover {background-color: var(--white);}
+
+section {margin: 36px 0;}
+
+#about p {max-width: 65ch;}
+
+.project-list {display: flex;
+  gap: 20px;}
+
+.project-card {flex: 1;
+  min-width: 0;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  padding: 20px;
+  transition: border-color 0.2s;}
+
+.project-card:hover {border-color: var(--purple);}
+
+.project-card img {display: block;
+  width: 100%;
+  height: auto;}
+
+.project-card p {color: var(--muted);}
+
+.project-link {display: inline-block;
+  padding: 8px 14px;
+  background-color: var(--purple);
+  color: var(--white);
+  transition: background-color 0.2s;}
+
+.project-link:hover {background-color: var(--orange);}
+
+footer {background-color: var(--ink);
+  color: var(--white);
+  padding: 20px 0;}
+
+footer a {color: var(--white);
+  transition: color 0.2s;}
+
+footer a:hover {color: var(--peach);}
+
+a:focus-visible {outline: 3px solid var(--orange);
+  outline-offset: 3px;}
+
+footer a:focus-visible {outline-color: var(--peach);}
+
+@media (max-width: 700px) {.header-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;}
+
+  .project-list {flex-direction: column;}}
